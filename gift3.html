@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Three Moments ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#ffb3c1,#ffd6e0);
+    font-family:'Playfair Display', serif;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:30px 15px;
+}
+
+/* TITLE */
+h1{
+    color:#ff1e4d;
+    margin-bottom:30px;
+    font-size:28px;
+    text-align:center;
+}
+
+/* GALLERY */
+.gallery{
+    display:flex;
+    gap:25px;
+    width:100%;
+    max-width:900px;
+    justify-content:center;
+}
+
+/* IMAGE CARD */
+.photo{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,0.25);
+    width:280px;
+    transition:transform 0.3s ease;
+}
+
+.photo:hover{
+    transform:scale(1.05);
+}
+
+.photo img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+/* CAPTION */
+.caption{
+    padding:12px;
+    text-align:center;
+    font-size:16px;
+    color:#ff4d6d;
+}
+
+/* FOOTER */
+.footer-text{
+    margin-top:35px;
+    font-size:18px;
+    color:#ff1e4d;
+    text-align:center;
+}
+
+/* 📱 MOBILE VIEW */
+@media(max-width:768px){
+
+    h1{
+        font-size:24px;
+    }
+
+    .gallery{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .photo{
+        width:90%;
+    }
+
+    .photo img{
+        height:260px;
+    }
+
+    .footer-text{
+        font-size:16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Three Moments, One Heart ❤️</h1>
+
+<div class="gallery">
+
+    <div class="photo">
+        <img src="photo1.jpeg" loading="lazy" alt="Memory 1">
+        <div class="caption">Love looks like this.</div>
+    </div>
+
+    <div class="photo">
+        <img src="photo2.jpeg" loading="lazy" alt="Memory 2">
+        <div class="caption">A moment I’ll always keep.</div>
+    </div>
+
+    <div class="photo">
+        <img src="photo3.jpeg" loading="lazy" alt="Memory 3">
+        <div class="caption">Us, just being us.</div>
+    </div>
+
+</div>
+
+<div class="footer-text">
+    Every picture holds a piece of my heart 💖
+</div>
+
+</body>
+</html>

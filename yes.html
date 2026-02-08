@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>You Said Yes ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    background:#ffd6dc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Poppins', sans-serif;
+}
+
+/* CARD */
+.container{
+    background:white;
+    padding:38px 28px;
+    border-radius:28px;
+    text-align:center;
+    width:92%;
+    max-width:520px;
+    box-shadow:0 20px 45px rgba(0,0,0,0.25);
+    animation:pop 0.8s ease forwards;
+}
+
+@keyframes pop{
+    from{ transform:scale(0.9); opacity:0; }
+    to{ transform:scale(1); opacity:1; }
+}
+
+.heart{
+    font-size:46px;
+    animation:beat 1.4s infinite;
+}
+
+@keyframes beat{
+    0%{ transform:scale(1); }
+    50%{ transform:scale(1.15); }
+    100%{ transform:scale(1); }
+}
+
+h1{
+    margin-top:14px;
+    font-size:26px;
+    color:#ff4d6d;
+    font-weight:700;
+}
+
+p{
+    margin-top:14px;
+    font-size:16px;
+    color:#555;
+    line-height:1.6;
+}
+
+.note{
+    margin-top:12px;
+    font-family:'Playfair Display', serif;
+    font-size:18px;
+    color:#ff4d6d;
+}
+
+/* 🎁 GIFTS */
+.gifts{
+    margin-top:26px;
+    display:flex;
+    justify-content:space-between;
+    gap:14px;
+}
+
+.gift{
+    flex:1;
+    background:#ffe2e7;
+    border-radius:18px;
+    padding:22px 10px;
+    text-decoration:none;
+    color:#ff4d6d;
+    font-weight:700;
+    box-shadow:0 12px 25px rgba(0,0,0,0.18);
+    transition:0.3s ease;
+}
+
+.gift span{
+    display:block;
+    font-size:26px;
+    margin-bottom:6px;
+}
+
+.gift:hover{
+    transform:translateY(-6px) scale(1.05);
+    box-shadow:0 18px 30px rgba(255,77,109,0.4);
+}
+
+/* 📱 MOBILE */
+@media(max-width:600px){
+    h1{ font-size:22px; }
+    p{ font-size:15px; }
+    .note{ font-size:17px; }
+
+    .gifts{
+        flex-direction:column;
+    }
+
+    .gift{
+        padding:20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="heart">❤️</div>
+
+    <h1>Yay, you chose YES!</h1>
+
+    <p>
+        That made my heart smile instantly.
+        I put love, thought, and a little madness
+        into what comes next.
+    </p>
+
+    <div class="note">
+        I made all of these just for you… hehe ✨
+    </div>
+
+    <!-- 🎁 GIFT CARDS -->
+    <div class="gifts">
+        <a href="gift.html" class="gift">
+            <span>🎁</span>
+            Gift 1
+        </a>
+
+        <a href="gift2.html" class="gift">
+            <span>🎁</span>
+            Gift 2
+        </a>
+
+        <a href="gift3.html" class="gift">
+            <span>🎁</span>
+            Gift 3
+        </a>
+    </div>
+</div>
+
+</body>
+</html>

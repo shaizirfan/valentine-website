@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gift 2 💖</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Playfair Display', serif;
+}
+
+body{
+    height:100vh;
+    background:linear-gradient(135deg,#ffb6c1,#ffd6e8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+audio{ display:none; }
+
+/* CARD */
+.card{
+    background:rgba(255,255,255,0.35);
+    backdrop-filter:blur(12px);
+    padding:40px 30px;
+    border-radius:28px;
+    text-align:center;
+    width:90%;
+    max-width:420px;
+    box-shadow:0 25px 60px rgba(0,0,0,0.3);
+    animation:fadeIn 1.2s ease forwards;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:scale(0.9)}
+    to{opacity:1; transform:scale(1)}
+}
+
+/* HEART */
+.heart{
+    font-size:70px;
+    cursor:pointer;
+    animation:beat 1.5s infinite;
+}
+
+@keyframes beat{
+    0%{transform:scale(1)}
+    50%{transform:scale(1.15)}
+    100%{transform:scale(1)}
+}
+
+h1{
+    margin-top:20px;
+    font-size:26px;
+    color:#ff1e4d;
+}
+
+p{
+    margin-top:15px;
+    font-size:18px;
+    color:#8a0033;
+    line-height:1.5;
+}
+
+/* MUSIC BAR */
+.music-bar{
+    margin-top:25px;
+    display:none;
+    justify-content:center;
+    gap:6px;
+}
+
+.bar{
+    width:6px;
+    height:20px;
+    background:#ff4d6d;
+    border-radius:4px;
+    animation:wave 1s infinite ease-in-out;
+}
+
+.bar:nth-child(2){ animation-delay:0.1s }
+.bar:nth-child(3){ animation-delay:0.2s }
+.bar:nth-child(4){ animation-delay:0.3s }
+.bar:nth-child(5){ animation-delay:0.4s }
+
+@keyframes wave{
+    0%{height:20px}
+    50%{height:45px}
+    100%{height:20px}
+}
+
+/* BACK BUTTON */
+.back-btn{
+    position:fixed;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    background:white;
+    color:#ff4d6d;
+    padding:14px 22px;
+    border-radius:30px;
+    font-weight:700;
+    text-decoration:none;
+    box-shadow:0 12px 25px rgba(0,0,0,0.25);
+}
+
+/* MOBILE */
+@media(max-width:600px){
+    h1{ font-size:22px }
+    p{ font-size:16px }
+    .heart{ font-size:60px }
+}
+</style>
+</head>
+
+<body>
+
+<audio id="song" loop>
+    <source src="song.mp3" type="audio/mp3">
+</audio>
+
+<div class="card">
+    <div class="heart" onclick="playSong()">❤️</div>
+
+    <h1>Tap the heart 🎵</h1>
+    <p>
+        Close your eyes,  
+        feel the music,  
+        every beat carries  
+        a little piece of my heart.
+    </p>
+
+    <div class="music-bar" id="bars">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+    </div>
+</div>
+
+<a href="yes.html" class="back-btn">⬅ Go back to see your next gift</a>
+
+<script>
+function playSong(){
+    const song = document.getElementById("song");
+    const bars = document.getElementById("bars");
+
+    song.play();
+    bars.style.display = "flex";
+}
+</script>
+
+</body>
+</html>

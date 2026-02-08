@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>A Special Gift ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    background:url("stripe.jpg") center/cover no-repeat;
+    overflow:hidden;
+    font-family:'Playfair Display', serif;
+}
+
+/* ================= FLOWER ================= */
+.bouquet{
+    position:absolute;
+    bottom:-300px;
+    left:50%;
+    transform:translateX(-50%);
+    width:480px;
+    z-index:1;
+    animation:slideUp 2.2s ease forwards;
+}
+
+@keyframes slideUp{
+    to{
+        bottom:50%;
+        transform:translate(-50%, 50%);
+    }
+}
+
+/* ================= TEXT BOX ================= */
+.text-box{
+    position:absolute;
+    top:30%;
+    left:50%;
+    width:280px;
+    padding:30px;
+    background:white;   /* TRANSPARENT */
+    backdrop-filter:blur(6px);           /* GLASS EFFECT */
+    border-radius:22px;
+    font-size:17px;
+    font-weight:700;
+    color:#ff4d6d;
+    box-shadow:0 18px 35px rgba(0,0,0,0.25);
+    opacity:0;
+    z-index:5;
+}
+
+/* ================= DESKTOP (UNCHANGED) ================= */
+.left1{ animation:moveLeft1 1s ease forwards 2.4s }
+.left2{ animation:moveLeft2 1s ease forwards 2.8s }
+.right1{ animation:moveRight1 1s ease forwards 3.2s }
+.right2{ animation:moveRight2 1s ease forwards 3.6s }
+
+@keyframes moveLeft1{
+    to{ opacity:1; transform:translate(-520px,-180px) rotate(-8deg) }
+}
+@keyframes moveLeft2{
+    to{ opacity:1; transform:translate(-520px,60px) rotate(-4deg) }
+}
+@keyframes moveRight1{
+    to{ opacity:1; transform:translate(240px,-180px) rotate(8deg) }
+}
+@keyframes moveRight2{
+    to{ opacity:1; transform:translate(240px,60px) rotate(4deg) }
+}
+
+/* ================= MOBILE ONLY ================= */
+@media(max-width:768px){
+
+    body{
+        overflow-y:auto;
+    }
+
+    /* KEEP FLOWER SLIDE */
+    .bouquet{
+        width:260px;
+        bottom:-260px;
+        z-index:0;
+    }
+
+    /* STACK TEXT VERTICALLY */
+    .text-box{
+        width:88%;
+        max-width:340px;
+        left:50%;
+        transform:translateX(-50%);
+        animation:stack 0.7s ease forwards;
+    }
+
+    .left1{ top:15%; animation-delay:2.4s }
+    .left2{ top:32%; animation-delay:3s }
+    .right1{ top:50%; animation-delay:3.6s }
+    .right2{ top:68%; animation-delay:4.2s }
+
+    @keyframes stack{
+        from{
+            opacity:0;
+            transform:translate(-50%, 30px);
+        }
+        to{
+            opacity:1;
+            transform:translate(-50%, 0);
+        }
+    }
+}
+
+/* ================= BACK BUTTON ================= */
+.back-btn{
+    position:fixed;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    background:white;
+    color:#ff4d6d;
+    padding:14px 22px;
+    border-radius:30px;
+    font-weight:700;
+    text-decoration:none;
+    box-shadow:0 12px 25px rgba(0,0,0,0.25);
+    z-index:10;
+    transition:0.3s ease;
+}
+
+.back-btn:hover{
+    transform:translateX(-50%) scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🌸 FLOWER -->
+<img src="flower.png" class="bouquet" alt="Bouquet">
+
+<!-- 💌 TEXT -->
+<div class="text-box left1">
+Every time you smile,  
+my heart forgets to stay calm,  
+turning moments unforgettable.
+</div>
+
+<div class="text-box left2">
+You are the kind of person  
+who makes silence feel safe,  
+and presence feel like home.
+</div>
+
+<div class="text-box right1">
+In a world full of noise,  
+you are my favorite calm,  
+the place my heart returns to.
+</div>
+
+<div class="text-box right2">
+If love needed a reason,  
+it would be the way you exist  
+so effortlessly in my life.
+</div>
+
+<a href="yes.html" class="back-btn">⬅ Go back to see your next gift</a>
+
+</body>
+</html>
